@@ -1,0 +1,17 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.DS_Store
+
+# Local data, cached features, weights and results
+EuroSAT/
+train/
+valid/
+test/
+results/
+EuroSAT_Figures/
+*.xlsx
+*.npz
+*.pth
+*.zip

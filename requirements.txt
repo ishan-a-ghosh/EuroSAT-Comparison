@@ -1,0 +1,15 @@
+huggingface-hub
+ipython
+jupyterlab
+keras>=3
+keras-hub
+matplotlib
+numpy
+openpyxl
+pandas
+Pillow
+scikit-learn
+seaborn
+tensorflow
+threadpoolctl
+torch
